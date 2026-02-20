@@ -206,7 +206,7 @@ useEffect(() => {
     Our Services
   </span>
 
-  <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+  <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balck ">
     WHAT WE OFFER IN
     <br />
 
